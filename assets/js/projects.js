@@ -56,8 +56,7 @@ window.PROJECTS = [
     coverWide: "04.jpg",
       blocks: [
       { t: "full",  src: "01.jpg" },
-      { t: "text",  cols: ["Our team developed the brand strategy and visual identity to unify the experience across Europe, bringing together multiple locally named concepts under one cohesive brand system.", "The identity was designed to feel vibrant, inviting, and memorable, creating a brand that naturally becomes part of people's everyday routines.
-"] },
+      { t: "text",  cols: ["Our team developed the brand strategy and visual identity to unify the experience across Europe, bringing together multiple locally named concepts under one cohesive brand system.", "The identity was designed to feel vibrant, inviting, and memorable, creating a brand that naturally becomes part of people's everyday routines."] },
       { t: "pair",  src: ["02.jpg", "03.jpg"] },
       { t: "full", src: "04.jpg" },
       { t: "trio",  src: ["05.jpg", "06.jpg", "07.jpg"] },
