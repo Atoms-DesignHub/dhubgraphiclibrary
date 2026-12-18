@@ -70,7 +70,7 @@ window.PROJECTS = [
     year: 2024,
     scope: ["Brand Identity", "Website", "Physical & Digital Collaterals"],
     summary: "Reimagining the modern kitchen—blending space-saving, zero-emissions tech with a sleek, approachable brand identity.",
-    credits: ["Creative lead: Aldo", "Designer: Amanda"],
+    credits: ["Creative lead: Aldo", "Designer: Amanda P"],
     cover: "cover.jpg",
     coverWide: "04.jpg",
     blocks: story([
