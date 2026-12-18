@@ -74,9 +74,16 @@ window.PROJECTS = [
     cover: "cover.jpg",
     coverWide: "04.jpg",
     blocks: story([
-      "Reflecting the brand's dynamic spirit to exude confidence, enthusiasm, and a touch of visionary flair with authority, yet approachability.",
-      "This clean, tech-forward aesthetic is applied consistently across our digital interfaces and physical touchpoints to reinforce a cutting-edge yet highly reliable brand presence which allows a holistic visual identity."
-    ])
+      { t: "video", src: "Mattas Innovair-Web.mp4"},
+      { t: "text", cols: [
+        "Reflecting the brand's dynamic spirit to exude confidence, enthusiasm, and a touch of visionary flair with authority, yet approachability.",
+        "This clean, tech-forward aesthetic is applied consistently across our digital interfaces and physical touchpoints to reinforce a cutting-edge yet highly reliable brand presence which allows a holistic visual identity."
+      ] },
+      { t: "pair", src: ["02.jpg", "03.jpg"] },
+      { t: "full", src: "04.jpg" },
+      { t: "trio", src: ["05.jpg", "06.jpg", "07.jpg"] },      
+      { t: "full", src: "01.jpg" }
+   ]
   },
   {
     slug: "greenline",
