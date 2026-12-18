@@ -65,17 +65,17 @@ window.PROJECTS = [
   },
   {
     slug: "morning-batch",
-    title: "Morning Batch",
-    client: "Morning Batch Bakery",
-    year: 2025,
-    scope: ["Packaging", "Illustration"],
-    summary: "Bread bags, pastry boxes and coffee cups for a neighbourhood bakery opening its third shop. Rising-dough shapes give every pack a different face while the system stays easy to reprint.",
-    credits: ["Creative lead: Name Surname", "Illustrator: Name Surname"],
+    title: "Mattas Innovair",
+    client: "Mattas",
+    year: 2024,
+    scope: ["Brand Identity", "Website", "Physical & Digital Collaterals"],
+    summary: "Reimagining the modern kitchen—blending space-saving, zero-emissions tech with a sleek, approachable brand identity.",
+    credits: ["Creative lead: Aldo", "Designer: Amanda"],
     cover: "cover.jpg",
     coverWide: "04.jpg",
     blocks: story([
-      "Each loaf gets its own shape, so staff can tell bags apart at a glance during the rush.",
-      "Two-colour printing keeps unit costs low on kraft stock."
+      "Reflecting the brand's dynamic spirit to exude confidence, enthusiasm, and a touch of visionary flair with authority, yet approachability.",
+      "This clean, tech-forward aesthetic is applied consistently across our digital interfaces and physical touchpoints to reinforce a cutting-edge yet highly reliable brand presence which allows a holistic visual identity."
     ])
   },
   {
