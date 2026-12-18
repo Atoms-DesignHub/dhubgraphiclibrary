@@ -70,10 +70,10 @@ window.PROJECTS = [
     year: 2024,
     scope: ["Brand Identity", "Website", "Physical & Digital Collaterals"],
     summary: "Reimagining the modern kitchen—blending space-saving, zero-emissions tech with a sleek, approachable brand identity.",
-    credits: ["Creative lead: Aldo", "Designer: Amanda P"],
+    credits: ["Creative lead: Aldo", "Designer: Amanda"],
     cover: "cover.jpg",
     coverWide: "04.jpg",
-    blocks: story([
+    blocks: [
       { t: "video", src: "Mattas Innovair-Web.mp4"},
       { t: "text", cols: [
         "Reflecting the brand's dynamic spirit to exude confidence, enthusiasm, and a touch of visionary flair with authority, yet approachability.",
