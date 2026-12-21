@@ -52,7 +52,7 @@ window.PROJECTS = [
     scope: ["Brand Identity", "Facility Branding", "Signage"],
     summary: "A brand system for a food platform that brings curated local restaurants under one roof, built to scale across 10+ planned European cities and piloted in Paris and Lisbon.",
     credits: ["Creative lead: Aldo", "Designer: Amanda"],
-    cover: "cover.jpg",
+    cover: "03.jpg",
     coverWide: "04.jpg",
       blocks: [
       { t: "full",  src: "01.jpg" },
