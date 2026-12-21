@@ -45,11 +45,11 @@ window.PROJECTS = [
     title: "Food Club",
     client: "Cloudkitchens®",
     year: 2026,
-    scope: ["Brand Identity", "Facility Branding", "Signage"],
+    scope: ["Brand Identity", "Facility Branding", "Signage", "Digital Collaterals"],
     summary: "A brand system for a food platform that brings curated local restaurants under one roof, built to scale across 10+ planned European cities and piloted in Paris and Lisbon.",
     credits: ["Creative lead: Aldo", "Designer: Amanda"],
-    cover: "03.jpg",
-    coverWide: "04.jpg",
+    cover: "cover.jpg",
+    coverWide: "cover.jpg",
       blocks: [
       { t: "full",  src: "01.jpg" },
       { t: "text",  cols: ["Our team developed the brand strategy and visual identity to unify the experience across Europe, bringing together multiple locally named concepts under one cohesive brand system.", "The identity was designed to feel vibrant, inviting, and memorable, creating a brand that naturally becomes part of people's everyday routines."] },
@@ -91,7 +91,7 @@ window.PROJECTS = [
     summary: "An identity system for a multi-brand restaurant chain in the Middle East, made to feel just as welcoming in the restaurant as at home, wherever hunger strikes.",
     credits: ["Creative lead & Designer: Aldo"],
     cover: "cover.jpg",
-    coverWide: "05.jpg",
+    coverWide: "cover.jpg",
       blocks: [
       { t: "video",  src: "01.mp4" },
       { t: "text",  cols: ["We designed the identity to work in both English and Arabic. Local regulations in the Middle East require the local language to appear on the brand, so both scripts were built into one system without weakening its look and feel.", "The identity was designed to feel vibrant, inviting and playful: a brand that becomes part of people's everyday routines and stands apart from the corporate, everyday surroundings Hunger Hub's locations sit in."] },      
