@@ -143,51 +143,6 @@ window.PROJECTS = [
       "Patterns are generated from the same grid, so new flavours slot in without a redesign."
     ])
   },
-  {
-    slug: "northbound",
-    title: "Northbound Coffee",
-    client: "Northbound",
-    year: 2023,
-    scope: ["Rebrand", "Merchandise"],
-    summary: "A rebrand for a commuter coffee chain, from cup sleeves and loyalty cards to a merch range that regulars actually wear.",
-    credits: ["Creative lead: Name Surname", "Designer: Name Surname"],
-    cover: "cover.jpg",
-    coverWide: "04.jpg",
-    blocks: story([
-      "Waves on the cup sleeve line up when cups are stacked on the counter.",
-      "The merch range sold out in the first month at two locations."
-    ])
-  },
-  {
-    slug: "courier-kit",
-    title: "Courier Kit",
-    client: "DHub Operations",
-    year: 2023,
-    scope: ["Wayfinding", "Uniform", "Print"],
-    summary: "Bags, jackets and hub signage for the delivery fleet. High-visibility blue and amber keep riders visible at night and make pickup points easy to find.",
-    credits: ["Creative lead: Name Surname", "Designer: Name Surname", "Production: Name Surname"],
-    cover: "cover.jpg",
-    coverWide: "04.jpg",
-    blocks: story([
-      "Signage was tested at night with riders before final colours were locked.",
-      "One stripe system across bag, jacket and door decal."
-    ])
-  },
-  {
-    slug: "late-shift",
-    title: "Late Shift",
-    client: "DHub Marketing",
-    year: 2022,
-    scope: ["Campaign", "Motion", "Social"],
-    summary: "An after-hours campaign for late-night delivery. Neon-on-violet stills and short loops for social, timed to go live after 10pm.",
-    credits: ["Creative lead: Name Surname", "Motion: Name Surname"],
-    cover: "cover.jpg",
-    coverWide: "04.jpg",
-    blocks: story([
-      "Posts were scheduled for after 10pm, when the audience was actually ordering.",
-      "Loops are under six seconds so they play fully before the scroll."
-    ])
-  }
 ];
 
 window.projectAsset = (p, file) => `assets/projects/${p.slug}/${file}`;
