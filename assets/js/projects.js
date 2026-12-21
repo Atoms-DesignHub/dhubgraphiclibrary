@@ -72,7 +72,7 @@ window.PROJECTS = [
     summary: "Reimagining the modern kitchen—blending space-saving, zero-emissions tech with a sleek, approachable brand identity.",
     credits: ["Creative lead: Aldo", "Designer: Amanda"],
     cover: "cover.jpg",
-    coverWide: "04.jpg",
+    coverWide: "web mockup.png",
     blocks: [
       { t: "video", src: "Mattas Innovair-Web.mp4"},
       { t: "text", cols: [
@@ -80,7 +80,7 @@ window.PROJECTS = [
         "This clean, tech-forward aesthetic is applied consistently across our digital interfaces and physical touchpoints to reinforce a cutting-edge yet highly reliable brand presence which allows a holistic visual identity."
       ] },
       { t: "video", src: "Mattas Innovair-Identity System.mp4"},
-      { t: "pair", src: ["web mockup.png.jpg", "mockup.png"] },
+      { t: "pair", src: ["Billboard_Mockup.png", "mockup.png"] },
       { t: "video", src: "Mattas Innovair-Socmed.mp4" },
       { t: "pair", src: ["hood in the kitchen.jpg", "socmed.png"] },      
       { t: "video", src: "Mattas Innovair-Web.mp4" }
