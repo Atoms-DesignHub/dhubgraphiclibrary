@@ -72,18 +72,17 @@ window.PROJECTS = [
     summary: "Reimagining the modern kitchen—blending space-saving, zero-emissions tech with a sleek, approachable brand identity.",
     credits: ["Creative lead: Aldo", "Designer: Amanda"],
     cover: "cover.jpg",
-    coverWide: "web mockup.png",
+    coverWide: "04.jpg",
     blocks: [
       { t: "video", src: "Mattas Innovair-Web.mp4"},
       { t: "text", cols: [
         "Reflecting the brand's dynamic spirit to exude confidence, enthusiasm, and a touch of visionary flair with authority, yet approachability.",
         "This clean, tech-forward aesthetic is applied consistently across our digital interfaces and physical touchpoints to reinforce a cutting-edge yet highly reliable brand presence which allows a holistic visual identity."
       ] },
-      { t: "video", src: "Mattas Innovair-Identity System.mp4"},
-      { t: "full", src: ["Billboard_Mockup.png"] },
-      { t: "video", src: "Mattas Innovair-Socmed.mp4" },
-      { t: "pair", src: ["hood in the kitchen.jpg", "socmed.png"] },      
-      { t: "full", src: "Prints.png" }
+      { t: "pair", src: ["02.jpg", "03.jpg"] },
+      { t: "full", src: "04.jpg" },
+      { t: "trio", src: ["05.jpg", "06.jpg", "07.jpg"] },
+      { t: "full", src: "01.jpg" }
    ]
   },
   {
@@ -102,19 +101,32 @@ window.PROJECTS = [
     ])
   },
   {
-    slug: "field-notes",
+    slug: "prokitchens",
     title: "ProKitchens",
-    client: "Field Notes Collective",
-    year: 2024,
+    client: "ProKitchens",
+    year: 2026,
     scope: ["Brand Identity", "Website", "Physical & Digital Collaterals"],
-    summary: "A weekend festival of talks and workshops spread over six venues. Arch shapes borrowed from the host buildings became the poster series, the stage backdrops and the signs between venues.",
-    credits: ["Creative lead: Name Surname", "Designer: Name Surname"],
+    summary: "A European commercial kitchen platform designed for food businesses of all sizes, providing the infrastructure and operational environment needed to grow.",
+    credits: ["Creative lead: Aldo", "Designer: Jasmine, Amanda"],
     cover: "cover.jpg",
-    coverWide: "04.jpg",
-    blocks: story([
-      "Every venue got its own arch, so attendees could match a poster to a door.",
-      "Pink and indigo survived the overcast weekend better than the original pastel tests."
-    ])
+    coverWide: "01.jpg",
+    blocks: [
+      { t: "video", src: "institutional.mp4", poster: "poster-institutional.jpg" },
+      { t: "text",  cols: [
+        "The team built the brand's 360° ecosystem—from strategy and visual identity to environmental branding and facility guidelines—creating a cohesive system that presents ProKitchens as a modern, enterprise-grade brand with a strong physical presence.",
+        "Built for both scalability and clear navigation, the deck strategy uses narrative flow to make complex data instantly clear. Through highly structured layouts and a crisp color palette, the template highlights their expansive portfolio and operational efficiency."
+      ] },
+      { t: "full",  src: "01.jpg" },
+      { t: "pair",  src: ["02.jpg", "03.jpg"] },
+      { t: "full",  src: "04.jpg" },
+      { t: "pair",  src: ["05.jpg", "06.jpg"] },
+      { t: "trio",  src: ["07.jpg", "08.jpg", "09.jpg"] },
+      { t: "video", src: "social-template.mp4", poster: "poster-social.jpg" },
+      { t: "full",  src: "overview.jpg" },
+      { t: "full",  src: "deck.jpg" },
+      { t: "pair",  src: ["print.jpg", "booth.jpg"] },
+      { t: "video", src: "taglines.mp4", poster: "poster-taglines.jpg" }
+    ]
   },
   {
     slug: "koji-house",
