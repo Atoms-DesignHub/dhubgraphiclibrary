@@ -101,7 +101,7 @@ window.PROJECTS = [
       { t: "video",  src: "04.mp4" }
       { t: "trio",  src: ["05.jpg", "06.jpg", "07.jpg"] },
       { t: "video",  src: "08.mp4" }
-    ])
+    ]
   },
   {
     slug: "prokitchens",
