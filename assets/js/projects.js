@@ -102,7 +102,7 @@ window.PROJECTS = [
   },
   {
     slug: "field-notes",
-    title: "Field Notes Festival",
+    title: "ProKitchens",
     client: "Field Notes Collective",
     year: 2024,
     scope: ["Event identity", "Poster series", "Wayfinding"],
