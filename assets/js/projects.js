@@ -86,18 +86,21 @@ window.PROJECTS = [
    ]
   },
   {
-    slug: "greenline",
-    title: "Greenline Market",
-    client: "Greenline",
-    year: 2025,
-    scope: ["Campaign", "Out of home", "Social"],
-    summary: "A launch campaign for a grocery delivery service built on condensed type and bold stripes that read at bus-stop distance and still work at phone size.",
-    credits: ["Creative lead: Name Surname", "Copywriter: Name Surname", "Motion: Name Surname"],
+    slug: "hungerhub",
+    title: "Hunger Hub",
+    year: 2023,
+    scope: ["Brand Identity", "Facility Branding", "Signage"],
+    summary: "A food brand for the Middle East, made to feel just as welcoming in the restaurant as at your door.",
+    credits: ["Creative lead & Designer: Aldo"],
     cover: "cover.jpg",
-    coverWide: "04.jpg",
-    blocks: story([
-      "Stripes double as a progress bar in the social cut-downs.",
-      "One headline per poster. Nothing smaller than you can read from the kerb."
+    coverWide: "05.jpg",
+      blocks: [
+      { t: "video",  src: "01.mp4" },
+      { t: "text",  cols: ["Our team developed the brand strategy and visual identity to unify the experience across Europe, bringing together multiple locally named concepts under one cohesive brand system.", "The identity was designed to feel vibrant, inviting, and memorable, creating a brand that naturally becomes part of people's everyday routines."] },
+      { t: "pair",  src: ["02.mp4", "03.jpg"] },
+      { t: "video",  src: "04.mp4" }
+      { t: "trio",  src: ["05.jpg", "06.jpg", "07.jpg"] },
+      { t: "video",  src: "08.mp4" }
     ])
   },
   {
