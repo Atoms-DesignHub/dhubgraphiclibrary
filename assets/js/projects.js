@@ -90,15 +90,14 @@ window.PROJECTS = [
     title: "Hunger Hub",
     year: 2023,
     scope: ["Brand Identity", "Facility Branding", "Signage"],
-    summary: "A food brand for the Middle East, made to feel just as welcoming in the restaurant as at your door.",
+    summary: "An identity system for a multi-brand restaurant chain in the Middle East, made to feel just as welcoming in the restaurant as at home, wherever hunger strikes.",
     credits: ["Creative lead & Designer: Aldo"],
     cover: "cover.jpg",
     coverWide: "05.jpg",
       blocks: [
       { t: "video",  src: "01.mp4" },
-      { t: "text",  cols: ["Our team developed the brand strategy and visual identity to unify the experience across Europe, bringing together multiple locally named concepts under one cohesive brand system.", "The identity was designed to feel vibrant, inviting, and memorable, creating a brand that naturally becomes part of people's everyday routines."] },
-      { t: "pair",  src: ["02.mp4", "03.jpg"] },
-      { t: "video",  src: "04.mp4" }
+      { t: "text",  cols: ["We designed the identity to work in both English and Arabic. Local regulations in the Middle East require the local language to appear on the brand, so both scripts were built into one system without weakening its look and feel.", "The identity was designed to feel vibrant, inviting and playful: a brand that becomes part of people's everyday routines and stands apart from the corporate, everyday surroundings Hunger Hub's locations sit in."] },      { t: "pair",  src: ["02.jpg", "03.jpg"] },
+      { t: "video",  src: "04.mp4" },
       { t: "trio",  src: ["05.jpg", "06.jpg", "07.jpg"] },
       { t: "video",  src: "08.mp4" }
     ]
