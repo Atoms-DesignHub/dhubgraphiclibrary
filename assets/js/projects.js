@@ -83,7 +83,7 @@ window.PROJECTS = [
       { t: "pair", src: ["Billboard_Mockup.png", "mockup.png"] },
       { t: "video", src: "Mattas Innovair-Socmed.mp4" },
       { t: "pair", src: ["hood in the kitchen.jpg", "socmed.png"] },      
-      { t: "video", src: "Mattas Innovair-Web.mp4" }
+      { t: "video", src: "Mattas Innovair-Socmed.mp4" }
    ]
   },
   {
