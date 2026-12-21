@@ -28,7 +28,6 @@
         </ul>
         <div class="menu-foot">
           <a href="mailto:${esc(S.email)}">${esc(S.email)}</a>
-          ${S.social.map((s) => `<a href="${esc(s.href)}">${esc(s.label)}</a>`).join("")}
         </div>
       </div>
       <div class="menu-work">
@@ -66,10 +65,6 @@
         <div>
           <h3>What we do</h3>
           <p>Brand identity, packaging, campaigns, wayfinding, motion and print.</p>
-        </div>
-        <div>
-          <h3>Follow</h3>
-          <ul>${S.social.map((s) => `<li><a href="${esc(s.href)}">${esc(s.label)}</a></li>`).join("")}</ul>
         </div>
       </div>
     </section>
@@ -125,8 +120,8 @@
 
     // Row rhythms (spans per card). Edit these to change the pattern.
     const RHYTHM = {
-      6: [[2, 4], [4, 2], [6]],   // desktop: small+wide, three equal, wide+small, two halves
-      2: [[1, 1], [2]]                          // tablet: pair, then one full-width
+      6: [[2, 4], [4, 2], [6]],   // desktop: small+wide, wide+small, one full-width
+      2: [[1, 1], [2]]            // tablet: pair, then one full-width
     };
     const layout = () => {
       const cols = parseInt(getComputedStyle(grid).getPropertyValue("--cols"), 10) || 6;
