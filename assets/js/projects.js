@@ -48,6 +48,7 @@ window.PROJECTS = [
   {
     slug: "foodclub",
     title: "Food Club",
+    client: "Cloudkitchens®",
     year: 2026,
     scope: ["Brand Identity", "Facility Branding", "Signage"],
     summary: "A brand system for a food platform that brings curated local restaurants under one roof, built to scale across 10+ planned European cities and piloted in Paris and Lisbon.",
@@ -88,6 +89,7 @@ window.PROJECTS = [
   {
     slug: "hungerhub",
     title: "Hunger Hub",
+    client: "Cloudkitchens®",
     year: 2023,
     scope: ["Brand Identity", "Facility Branding", "Signage"],
     summary: "An identity system for a multi-brand restaurant chain in the Middle East, made to feel just as welcoming in the restaurant as at home, wherever hunger strikes.",
