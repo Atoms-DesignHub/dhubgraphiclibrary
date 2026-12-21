@@ -81,7 +81,7 @@ window.PROJECTS = [
       ] },
       { t: "pair", src: ["02.jpg", "03.jpg"] },
       { t: "full", src: "04.jpg" },
-      { t: "trio", src: ["05.jpg", "06.jpg", "07.jpg"] },
+      { t: "trio", src: ["06.jpg", "05.jpg", "07.jpg"] },
       { t: "full", src: "01.jpg" }
    ]
   },
@@ -96,9 +96,10 @@ window.PROJECTS = [
     coverWide: "05.jpg",
       blocks: [
       { t: "video",  src: "01.mp4" },
-      { t: "text",  cols: ["We designed the identity to work in both English and Arabic. Local regulations in the Middle East require the local language to appear on the brand, so both scripts were built into one system without weakening its look and feel.", "The identity was designed to feel vibrant, inviting and playful: a brand that becomes part of people's everyday routines and stands apart from the corporate, everyday surroundings Hunger Hub's locations sit in."] },      { t: "pair",  src: ["02.jpg", "03.jpg"] },
+      { t: "text",  cols: ["We designed the identity to work in both English and Arabic. Local regulations in the Middle East require the local language to appear on the brand, so both scripts were built into one system without weakening its look and feel.", "The identity was designed to feel vibrant, inviting and playful: a brand that becomes part of people's everyday routines and stands apart from the corporate, everyday surroundings Hunger Hub's locations sit in."] },      
+      { t: "trio",  src: ["05.jpg", "06.jpg", "07.jpg"] },      
       { t: "video",  src: "04.mp4" },
-      { t: "trio",  src: ["05.jpg", "06.jpg", "07.jpg"] },
+      { t: "pair",  src: ["02.jpg", "03.jpg"] },
       { t: "video",  src: "08.mp4" }
     ]
   },
