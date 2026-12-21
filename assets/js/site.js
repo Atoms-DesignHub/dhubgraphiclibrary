@@ -125,7 +125,7 @@
 
     // Row rhythms (spans per card). Edit these to change the pattern.
     const RHYTHM = {
-      6: [[2, 4], [2, 2, 2], [4, 2], [3, 3]],   // desktop: small+wide, three equal, wide+small, two halves
+      6: [[2, 4], [4, 2], [3, 3]],   // desktop: small+wide, three equal, wide+small, two halves
       2: [[1, 1], [2]]                          // tablet: pair, then one full-width
     };
     const layout = () => {
