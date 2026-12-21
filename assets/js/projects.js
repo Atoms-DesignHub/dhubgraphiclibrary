@@ -67,18 +67,19 @@ window.PROJECTS = [
     scope: ["Brand Identity", "Website", "Physical & Digital Collaterals"],
     summary: "Reimagining the modern kitchen—blending space-saving, zero-emissions tech with a sleek, approachable brand identity.",
     credits: ["Creative lead: Aldo", "Designer: Amanda"],
-    cover: "cover.jpg",
-    coverWide: "04.jpg",
+    cover: "socmed.png",
+    coverWide: "web mockup.png",
     blocks: [
       { t: "video", src: "Mattas Innovair-Web.mp4"},
       { t: "text", cols: [
         "Reflecting the brand's dynamic spirit to exude confidence, enthusiasm, and a touch of visionary flair with authority, yet approachability.",
         "This clean, tech-forward aesthetic is applied consistently across our digital interfaces and physical touchpoints to reinforce a cutting-edge yet highly reliable brand presence which allows a holistic visual identity."
       ] },
-      { t: "pair", src: ["02.jpg", "03.jpg"] },
-      { t: "full", src: "04.jpg" },
-      { t: "trio", src: ["06.jpg", "05.jpg", "07.jpg"] },
-      { t: "full", src: "01.jpg" }
+      { t: "video", src: "Mattas Innovair-Identity System.mp4" },
+      { t: "full", src: "Billboard_Mockup.png" },
+      { t: "video", src: "Mattas Innovair-Socmed.mp4"},
+      { t: "pair",  src: ["hood in the kitchen.jpg", "socmed.png"] },
+      { t: "full", src: "Prints.png" }
    ]
   },
   {
@@ -130,12 +131,12 @@ window.PROJECTS = [
   },
   {
     slug: "koji-house",
-    title: "Kōji House",
-    client: "Kōji House",
-    year: 2024,
-    scope: ["Brand identity", "Packaging"],
+    title: "ProFood Properties",
+    client: "ProFood Solutions",
+    year: 2023,
+    scope: ["Brand identity", "Website", "Social Media"],
     summary: "Identity and jar labels for a fermentation kitchen. A quarter-circle grid stands in for the slow growth of kōji and lets every product line carry its own pattern.",
-    credits: ["Creative lead: Name Surname", "Designer: Name Surname"],
+    credits: ["Creative lead: Aldo", "Designer: Amanda"],
     cover: "cover.jpg",
     coverWide: "04.jpg",
     blocks: story([
