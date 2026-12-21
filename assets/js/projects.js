@@ -24,15 +24,10 @@ window.SITE = {
   name: "Graphic Project Library",
   // Statement shown between the showreel and the work grid
   statement: "Big brand moments, small everyday materials, every piece gets elevated the same way.",
-  email: "graphic@dhub.example",
+  email: "designhub-leads@cloudkitchens.com ",
   // Landing-page showreel: replace this file with your own film (MP4, H.264, muted, ideally under 10 MB).
   reelVideo: "assets/reel/showreel-web.mp4",   // compressed web version (original kept as showreel.mp4)
   reelPoster: "assets/reel/showreel-poster.jpg",   // still frame shown while the film loads
-  social: [
-    { label: "Instagram", href: "#" },
-    { label: "Behance", href: "#" },
-    { label: "LinkedIn", href: "#" }
-  ]
 };
 
 const story = (notes) => [
