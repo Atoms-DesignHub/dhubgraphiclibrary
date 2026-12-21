@@ -79,10 +79,11 @@ window.PROJECTS = [
         "Reflecting the brand's dynamic spirit to exude confidence, enthusiasm, and a touch of visionary flair with authority, yet approachability.",
         "This clean, tech-forward aesthetic is applied consistently across our digital interfaces and physical touchpoints to reinforce a cutting-edge yet highly reliable brand presence which allows a holistic visual identity."
       ] },
-      { t: "pair", src: ["02.jpg", "03.jpg"] },
-      { t: "full", src: "04.jpg" },
-      { t: "trio", src: ["05.jpg", "06.jpg", "07.jpg"] },      
-      { t: "full", src: "01.jpg" }
+      { t: "video", src: "Mattas Innovair-Identity System.mp4"},
+      { t: "pair", src: ["web mockup.png.jpg", "mockup.png"] },
+      { t: "video", src: "Mattas Innovair-Socmed.mp4" },
+      { t: "pair", src: ["hood in the kitchen.jpg", "socmed.png"] },      
+      { t: "video", src: "Mattas Innovair-Web.mp4" }
    ]
   },
   {
