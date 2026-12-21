@@ -105,7 +105,7 @@ window.PROJECTS = [
     title: "ProKitchens",
     client: "Field Notes Collective",
     year: 2024,
-    scope: ["Event identity", "Poster series", "Wayfinding"],
+    scope: ["Brand Identity", "Website", "Physical & Digital Collaterals"],
     summary: "A weekend festival of talks and workshops spread over six venues. Arch shapes borrowed from the host buildings became the poster series, the stage backdrops and the signs between venues.",
     credits: ["Creative lead: Name Surname", "Designer: Name Surname"],
     cover: "cover.jpg",
