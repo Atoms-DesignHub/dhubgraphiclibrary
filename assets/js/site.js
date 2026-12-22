@@ -1,6 +1,7 @@
 /* Shared behaviour: menu, footer, home page (showreel + grid), project page. */
 (() => {
   const S = window.SITE, P = window.PROJECTS, asset = window.projectAsset;
+  const mail = String(S.email || "").trim();
   const $ = (s, el = document) => el.querySelector(s);
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const link = (p) => `project.html?p=${encodeURIComponent(p.slug)}`;
@@ -27,7 +28,7 @@
           <li><a class="big" href="${home}#contact">Contact</a></li>
         </ul>
         <div class="menu-foot">
-          <a href="mailto:${esc(S.email)}">${esc(S.email)}</a>
+          <a href="mailto:${esc(mail)}">${esc(mail)}</a>
         </div>
       </div>
       <div class="menu-work">
@@ -61,8 +62,13 @@
     <section class="contact" id="contact" aria-labelledby="contact-h">
       <h2 class="display" id="contact-h">Have a design request? Let’s make it.</h2>
       <div class="contact-row">
-        <div><a class="mail" href="mailto:${esc(S.email)}">${esc(S.email)}</a></div>
-        <div>
+        <div class="contact-cta">
+          <a class="btn" href="mailto:${esc(mail)}">Contact us
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </a>
+          <a class="mail" href="mailto:${esc(mail)}">${esc(mail)}</a>
+        </div>
+        <div class="contact-what">
           <h3>What we do</h3>
           <p>Brand identity, packaging, campaigns, wayfinding, motion and print.</p>
         </div>
@@ -157,19 +163,23 @@
       return;
     }
     const p = P[i], next = P[(i + 1) % P.length];
-    const img = (f, alt = "") => `<img src="${asset(p, f)}" alt="${esc(alt)}" loading="lazy">`;
+    // .mp4 / .webm / .mov files play as looping videos; everything else (jpg, png, gif) is an image
+    const isVid = (f) => /\.(mp4|webm|mov)$/i.test(f);
+    const img = (f, alt = "", t = "full") => isVid(f)
+      ? `<video src="${asset(p, f)}" ${t === "full" ? "" : `style="aspect-ratio:4/5;object-fit:cover"`} autoplay muted loop playsinline></video>`
+      : `<img src="${asset(p, f)}" alt="${esc(alt)}" loading="lazy">`;
     const block = (b) => {
       if (b.t === "text") return `<div class="p-row text">${b.cols.map((c) => `<p>${esc(c)}</p>`).join("")}</div>`;
       if (b.t === "video") return `<div class="p-row full"><video src="${asset(p, b.src)}" ${b.poster ? `poster="${asset(p, b.poster)}"` : ""} autoplay muted loop playsinline></video></div>`;
       const srcs = [].concat(b.src);
-      return `<div class="p-row ${b.t}">${srcs.map((s) => img(s, p.title)).join("")}</div>`;
+      return `<div class="p-row ${b.t}">${srcs.map((s) => img(s, p.title, b.t)).join("")}</div>`;
     };
     document.title = `${p.title} — ${S.name}`;
     main.innerHTML = `
       <header class="p-head">
         <div class="p-title">
           <h1 class="display">${esc(p.title)}</h1>
-          <p class="client">for ${esc(p.client)}</p>
+          ${p.client ? `<p class="client">for ${esc(p.client)}</p>` : ""}
         </div>
         <p class="p-summary">${esc(p.summary)}</p>
         <div class="p-meta">
