@@ -62,12 +62,7 @@
     <section class="contact" id="contact" aria-labelledby="contact-h">
       <h2 class="display" id="contact-h">Have a design request? Let’s make it.</h2>
       <div class="contact-row">
-        <div class="contact-cta">
-          <a class="btn" href="mailto:${esc(mail)}">Contact us
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
-          </a>
-          <a class="mail" href="mailto:${esc(mail)}">${esc(mail)}</a>
-        </div>
+        <div><a class="mail" href="mailto:${esc(mail)}">${esc(mail)}</a></div>
         <div class="contact-what">
           <h3>What we do</h3>
           <p>Brand identity, packaging, campaigns, wayfinding, motion and print.</p>
@@ -94,6 +89,11 @@
   if (page === "home") {
     $("#site-title").textContent = S.name;
     $("#statement").textContent = S.statement;
+    // "Contact us" button beside the statement, bottom-aligned on the right
+    $("#statement").insertAdjacentHTML("afterend", `
+      <a class="btn" href="mailto:${esc(mail)}">Contact us
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+      </a>`);
     document.title = `${S.name} — Selected work`;
 
     // Showreel: one looping film
