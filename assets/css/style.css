@@ -216,7 +216,31 @@ body.on-dark .brand, body.menu-open .brand { color: var(--white); }
 .section { padding: clamp(64px, 9vw, 140px) var(--gutter); }
 
 /* ============ Statement ============ */
-.statement { padding: clamp(80px, 12vw, 200px) var(--gutter) 0; }
+.statement {
+  padding: clamp(80px, 12vw, 200px) var(--gutter) 0;
+  display: flex;
+  flex-wrap: wrap;                  /* button drops below the text on small screens */
+  justify-content: space-between;   /* text on the left, button flush with the right edge */
+  align-items: flex-end;            /* button lines up with the last line of text */
+  gap: 32px var(--gutter);
+}
+.btn {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 26px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--white);
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform .4s var(--ease), background .3s;
+}
+.btn:hover { transform: translateY(-2px); background: #333; }
+.btn svg { transition: transform .4s var(--ease); }
+.btn:hover svg { transform: translateX(3px); }
 .statement-text {
   font-weight: 400;            /* Google Sans' lightest weight */
   font-variation-settings: "GRAD" -50;   /* thinner strokes for a lighter feel */
@@ -303,24 +327,7 @@ body.on-dark .brand, body.menu-open .brand { color: var(--white); }
   align-items: flex-end;
   gap: 40px var(--gutter);
 }
-.contact-cta { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
 .contact-what { max-width: 34ch; }
-.btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 16px 26px;
-  border-radius: 999px;
-  background: var(--white);
-  color: var(--ink);
-  font-size: 17px;
-  font-weight: 600;
-  text-decoration: none;
-  transition: transform .4s var(--ease), background .3s;
-}
-.btn:hover { transform: translateY(-2px); background: #e6e6e6; }
-.btn svg { transition: transform .4s var(--ease); }
-.btn:hover svg { transform: translateX(3px); }
 .contact .mail {
   font-size: 18px;
   font-weight: 500;
