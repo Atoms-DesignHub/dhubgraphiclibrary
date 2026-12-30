@@ -70,9 +70,10 @@ body.menu-open { overflow: hidden; }
   -webkit-backdrop-filter: saturate(1.4) blur(16px);
   backdrop-filter: saturate(1.4) blur(16px);
   border-bottom: 1px solid rgba(0, 0, 0, .06);
-  transition: background .3s, border-color .3s;
+  transition: background .3s, border-color .3s, backdrop-filter .3s, -webkit-backdrop-filter .3s;
 }
 body.on-dark .topbar { background: rgba(0, 0, 0, .45); border-bottom-color: rgba(255, 255, 255, .08); }
+body.on-hero .topbar { background: transparent; border-bottom-color: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
 body.menu-open .topbar { background: transparent; border-bottom-color: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
 .brand {
   font-size: 19px;
