@@ -11,8 +11,9 @@
 
   /* ---------- Top bar + menu ---------- */
   document.body.insertAdjacentHTML("afterbegin", `
+    <span class="brand brand-grey" aria-hidden="true">${esc(S.name)}</span>
+    <a class="brand" href="${home || "#top"}">${esc(S.name)}</a>
     <header class="topbar">
-      <a class="brand" href="${home || "#top"}">${esc(S.name)}</a>
       <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuPanel" aria-label="Open menu">
         <span class="ic" aria-hidden="true">
           <svg class="i-open" width="20" height="20" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 5.5h11M2.5 10.5h11"/></svg>
