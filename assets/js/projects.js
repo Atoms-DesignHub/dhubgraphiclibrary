@@ -137,8 +137,8 @@ window.PROJECTS = [
     scope: ["Brand identity", "Website", "Social Media"],
     summary: "Backed by the ATOMS, ProFood Properties develops modern food production and refrigerated storage facilities across 500 locations worldwide. The brand's clean and dependable look reflects its global reach and hands-on expertise.",
     credits: ["Creative lead: Aldo", "Designer: Amanda"],
-    cover: "socmed-mockup.png",
-    coverWide: "website-mockup.jpeg",
+    cover: "website-mockup.jpeg",
+    coverWide: "socmed-mockup.png",
     blocks: [
     { t: "full",  src: "brand-mockup.jpeg" }, 
     { t: "text",  cols: [
