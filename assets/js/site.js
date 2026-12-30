@@ -77,9 +77,11 @@
   /* ---------- Brand colour follows the section under it ---------- */
   const tone = () => {
     const y = 50;
-    const dark = [...document.querySelectorAll(".contact, .footer")]
+    const dark = [...document.querySelectorAll(".hero, .contact, .footer")]
       .some((el) => { const r = el.getBoundingClientRect(); return r.top <= y && r.bottom >= y; });
     document.body.classList.toggle("on-dark", dark);
+    const hero = document.querySelector(".hero");
+    document.body.classList.toggle("on-hero", !!hero && hero.getBoundingClientRect().bottom > y);
   };
   let ticking = false;
   addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { tone(); ticking = false; }); } }, { passive: true });
