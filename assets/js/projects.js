@@ -137,7 +137,7 @@ window.PROJECTS = [
     scope: ["Brand identity", "Website", "Social Media"],
     summary: "Identity and jar labels for a fermentation kitchen. A quarter-circle grid stands in for the slow growth of kōji and lets every product line carry its own pattern.",
     credits: ["Creative lead: Aldo", "Designer: Amanda"],
-    cover: "cover.jpg",
+    cover: "socmed-mockup.png",
     coverWide: "website-mockup.jpeg",
     blocks: [
     { t: "full",  src: "brand-mockup.jpeg" }, 
