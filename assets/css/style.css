@@ -75,15 +75,21 @@ body.menu-open { overflow: hidden; }
 body.on-dark .topbar { background: rgba(0, 0, 0, .45); border-bottom-color: rgba(255, 255, 255, .08); }
 body.on-hero .topbar { background: transparent; border-bottom-color: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
 body.menu-open .topbar { background: transparent; border-bottom-color: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.topbar { justify-content: flex-end; }
 .brand {
+  position: fixed;
+  z-index: 62;
+  left: var(--gutter);
+  top: calc(var(--bar-pad) + 26px);
+  transform: translateY(-50%);
   font-size: 19px;
   font-weight: 700;
   letter-spacing: -.01em;
   text-decoration: none;
-  color: var(--ink);
-  transition: color .3s;
+  color: var(--white);
+  mix-blend-mode: difference;
 }
-body.on-dark .brand, body.menu-open .brand { color: var(--white); }
+.brand-grey { z-index: 61; color: var(--ink); mix-blend-mode: saturation; pointer-events: none; }
 
 .menu-btn {
   display: grid;
