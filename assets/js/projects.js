@@ -135,7 +135,7 @@ window.PROJECTS = [
     client: "ProFood Solutions",
     year: 2023,
     scope: ["Brand identity", "Website", "Social Media"],
-    summary: "Backed by the ATOMs corporation, ProFood Properties develops modern food production and refrigerated storage facilities across 500 locations worldwide. The brand's clean and dependable look reflects its global reach and hands-on expertise.",
+    summary: "Backed by the ATOMS, ProFood Properties develops modern food production and refrigerated storage facilities across 500 locations worldwide. The brand's clean and dependable look reflects its global reach and hands-on expertise.",
     credits: ["Creative lead: Aldo", "Designer: Amanda"],
     cover: "socmed-mockup.png",
     coverWide: "website-mockup.jpeg",
