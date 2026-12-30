@@ -21,7 +21,7 @@
 ------------------------------------------------------------------- */
 
 window.SITE = {
-  name: "Graphic Project Library",
+  name: "DesignHub Graphic Library",
   // Statement shown between the showreel and the work grid
   statement: "Big brand moments, small everyday materials, every piece gets elevated the same way.",
   email: "designhub-leads@cloudkitchens.com ",
