@@ -138,11 +138,16 @@ window.PROJECTS = [
     summary: "Identity and jar labels for a fermentation kitchen. A quarter-circle grid stands in for the slow growth of kōji and lets every product line carry its own pattern.",
     credits: ["Creative lead: Aldo", "Designer: Amanda"],
     cover: "cover.jpg",
-    coverWide: "04.jpg",
-    blocks: story([
-      "Red is used only for the house mark and the batch number.",
-      "Patterns are generated from the same grid, so new flavours slot in without a redesign."
-    ])
+    coverWide: "website-mockup.jpeg",
+    blocks: [
+    { t: "full",  src: "brand-mockup.jpeg" }, 
+    { t: "text",  cols: [
+        "The design language is professional and  in favor of structural stability, reliability, and chain expertise.",
+        "This resulted in a distraction-free digital experience."
+    ] },
+    { t: "pair",  src: ["deck-mockup.jpeg", "website-mockup.jpeg"] },
+    { t: "video",  src: "Socmed 3.mp4" }
+    ]
   },
 ];
 
