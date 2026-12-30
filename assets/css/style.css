@@ -86,10 +86,16 @@ body.menu-open .topbar { background: transparent; border-bottom-color: transpare
   font-weight: 700;
   letter-spacing: -.01em;
   text-decoration: none;
-  color: var(--white);
-  mix-blend-mode: difference;
+  color: var(--ink);
+  transition: color .3s;
 }
-.brand-grey { z-index: 61; color: var(--ink); mix-blend-mode: saturation; pointer-events: none; }
+.brand-grey { z-index: 61; color: var(--ink); pointer-events: none; visibility: hidden; }
+/* Over the video only: letters flip light/dark against it, in greys */
+body.on-hero .brand { color: var(--white); mix-blend-mode: difference; transition: none; }
+body.on-hero .brand-grey { visibility: visible; mix-blend-mode: saturation; }
+/* Dark sections and the open menu: white */
+body.on-dark:not(.on-hero) .brand, body.menu-open .brand { color: var(--white); mix-blend-mode: normal; }
+body.menu-open .brand-grey { visibility: hidden; }
 
 .menu-btn {
   display: grid;
