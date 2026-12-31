@@ -50,7 +50,7 @@ window.PROJECTS = [
     credits: ["Creative lead: Aldo", "Designer: Amanda"],
     cover: "cover.jpg",
     coverWide: "cover.jpg",
-      blocks: [
+    blocks: [
       { t: "full",  src: "01.jpg" },
       { t: "text",  cols: ["Our team developed the brand strategy and visual identity to unify the experience across Europe, bringing together multiple locally named concepts under one cohesive brand system.", "The identity was designed to feel vibrant, inviting, and memorable, creating a brand that naturally becomes part of people's everyday routines."] },
       { t: "pair",  src: ["02.jpg", "03.jpg"] },
@@ -70,17 +70,17 @@ window.PROJECTS = [
     cover: "socmed.png",
     coverWide: "web mockup.png",
     blocks: [
-      { t: "video", src: "Mattas Innovair-Web.mp4"},
+      { t: "video", src: "Mattas Innovair-Web.mp4" },
       { t: "text", cols: [
         "Reflecting the brand's dynamic spirit to exude confidence, enthusiasm, and a touch of visionary flair with authority, yet approachability.",
         "This clean, tech-forward aesthetic is applied consistently across our digital interfaces and physical touchpoints to reinforce a cutting-edge yet highly reliable brand presence which allows a holistic visual identity."
       ] },
       { t: "video", src: "Mattas Innovair-Identity System.mp4" },
       { t: "full", src: "Billboard_Mockup.png" },
-      { t: "video", src: "Mattas Innovair-Socmed.mp4"},
+      { t: "video", src: "Mattas Innovair-Socmed.mp4" },
       { t: "pair",  src: ["hood in the kitchen.jpg", "socmed.png"] },
       { t: "full", src: "Prints.png" }
-   ]
+    ]
   },
   {
     slug: "hungerhub",
@@ -92,10 +92,10 @@ window.PROJECTS = [
     credits: ["Creative lead & Designer: Aldo"],
     cover: "cover.jpg",
     coverWide: "cover.jpg",
-      blocks: [
+    blocks: [
       { t: "video",  src: "01.mp4" },
-      { t: "text",  cols: ["We designed the identity to work in both English and Arabic. Local regulations in the Middle East require the local language to appear on the brand, so both scripts were built into one system without weakening its look and feel.", "The identity was designed to feel vibrant, inviting and playful: a brand that becomes part of people's everyday routines and stands apart from the corporate, everyday surroundings Hunger Hub's locations sit in."] },      
-      { t: "trio",  src: ["06.jpg", "05.jpg", "07.jpg"] },      
+      { t: "text",  cols: ["We designed the identity to work in both English and Arabic. Local regulations in the Middle East require the local language to appear on the brand, so both scripts were built into one system without weakening its look and feel.", "The identity was designed to feel vibrant, inviting and playful: a brand that becomes part of people's everyday routines and stands apart from the corporate, everyday surroundings Hunger Hub's locations sit in."] },
+      { t: "trio",  src: ["06.jpg", "05.jpg", "07.jpg"] },
       { t: "video",  src: "04.mp4" },
       { t: "pair",  src: ["02.jpg", "03.jpg"] },
       { t: "video",  src: "08.mp4" }
@@ -109,24 +109,19 @@ window.PROJECTS = [
     scope: ["Brand Identity", "Website", "Physical & Digital Collaterals"],
     summary: "A European commercial kitchen platform designed for food businesses of all sizes, providing the infrastructure and operational environment needed to grow.",
     credits: ["Creative lead: Aldo", "Designer: Jasmine, Amanda"],
-    cover: "cover.jpg",
-    coverWide: "01.jpg",
+    cover: "cover-phone.jpg",            // 1600 × 2000 px (4:5)
+    coverWide: "cover-phone-wide.jpg",   // 2560 × 1440 px (16:9)
     blocks: [
-      { t: "video", src: "institutional.mp4", poster: "poster-institutional.jpg" },
+      { t: "video", src: "social-template.mp4", poster: "poster-social.jpg" },
       { t: "text",  cols: [
         "The team built the brand's 360° ecosystem—from strategy and visual identity to environmental branding and facility guidelines—creating a cohesive system that presents ProKitchens as a modern, enterprise-grade brand with a strong physical presence.",
         "Built for both scalability and clear navigation, the deck strategy uses narrative flow to make complex data instantly clear. Through highly structured layouts and a crisp color palette, the template highlights their expansive portfolio and operational efficiency."
       ] },
-      { t: "full",  src: "01.jpg" },
-      { t: "pair",  src: ["02.jpg", "03.jpg"] },
-      { t: "full",  src: "04.jpg" },
+      { t: "video", src: "institutional.mp4", poster: "poster-institutional.jpg" },
       { t: "pair",  src: ["05.jpg", "06.jpg"] },
-      { t: "trio",  src: ["07.jpg", "08.jpg", "09.jpg"] },
-      { t: "video", src: "social-template.mp4", poster: "poster-social.jpg" },
-      { t: "full",  src: "overview.jpg" },
-      { t: "full",  src: "deck.jpg" },
-      { t: "pair",  src: ["print.jpg", "booth.jpg"] },
-      { t: "video", src: "taglines.mp4", poster: "poster-taglines.jpg" }
+      { t: "full",  src: "screen.jpg" },                 // 2560 × 1440 px (16:9)
+      { t: "full",  src: "deck.jpg" },                   // 2560 × 1440 px (16:9)
+      { t: "pair",  src: ["print.jpg", "booth.jpg"] }    // 2000 × 2500 px each (4:5)
     ]
   },
   {
@@ -140,15 +135,15 @@ window.PROJECTS = [
     cover: "website-mockup.jpeg",
     coverWide: "socmed-mockup.png",
     blocks: [
-    { t: "full",  src: "brand-mockup.jpeg" }, 
-    { t: "text",  cols: [
+      { t: "full",  src: "brand-mockup.jpeg" },
+      { t: "text",  cols: [
         "The design language is professional and  in favor of structural stability, reliability, and chain expertise.",
         "This resulted in a distraction-free digital experience."
-    ] },
-    { t: "pair",  src: ["deck-mockup.jpeg", "website-mockup.jpeg"] },
-    { t: "video",  src: "Socmed 3.mp4" }
+      ] },
+      { t: "pair",  src: ["deck-mockup.jpeg", "website-mockup.jpeg"] },
+      { t: "video",  src: "Socmed 3.mp4" }
     ]
-  },
+  }
 ];
 
 window.projectAsset = (p, file) => `assets/projects/${p.slug}/${file}`;
